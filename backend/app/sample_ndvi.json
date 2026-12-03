@@ -116,5 +116,37 @@
       "ndvi": 0.393,
       "cloud_cover": 0.9
     }
+  ],
+  "lugoj": [
+    {
+      "date": "2026-04-30",
+      "ndvi": 0.545,
+      "cloud_cover": 12.7
+    },
+    {
+      "date": "2026-06-19",
+      "ndvi": 0.598,
+      "cloud_cover": 2.4
+    },
+    {
+      "date": "2026-07-26",
+      "ndvi": 0.514,
+      "cloud_cover": 23.9
+    },
+    {
+      "date": "2026-08-15",
+      "ndvi": 0.401,
+      "cloud_cover": 3.1
+    },
+    {
+      "date": "2026-09-17",
+      "ndvi": 0.365,
+      "cloud_cover": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "ndvi": 0.296,
+      "cloud_cover": 8.4
+    }
   ]
 }
